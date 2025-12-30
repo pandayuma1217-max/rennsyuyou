@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  ※これは詐欺体験のためのページであり、請求内容は架空のものです。
+
+<h1>登録完了</h1>
+<h3>写真を撮らせていただきました</h3>
+<p>お客様の会員登録が正常に完了しました</p>
+<p>期限内に77777円お支払いください。</p>
+<p>お支払いいただけない場合、法的処置をとらせていただきます。</p>
+<p>期限は９時間です</p>
+<div id="t">09:00:00</div> <style> #t { font-size: 64px; /* ← ここでサイズ調整！ */ font-weight: bold; color: #0077cc; text-align: center; margin-top: 40px; font-family: 'Courier New', monospace; } </style> <script> let s = 32400; setInterval(_ => { t.textContent = [s/3600|0, s/60%60|0, s%60] .map(v => String(v).padStart(2, 0)) .join(':'); if (s-- < 0) s = (+t.textContent.slice(0, 2) + 1) * 3600; }, 1000); </script>
+
+<h2>お問い合わせ先</h2>
+<table border=1>
+  <tr>
+    <td>電話番号</td>
+    <td>0121-123-456</td>
+  </tr>
+  <tr>
+    <td>メールアドレス</td>
+    <td>ioio@skdjfkd.com</td>
+  </tr>
+</table>
+<h2>お振込先</h2>
+<table border=1>
+  <tr>
+    <td>銀行名</td>
+    <td>詐欺体験銀行</td>
+  </tr>
+  <tr>
+    <td>口座番号</td>
+    <td>123456</td>
+  </tr>
+</table>
+<h2>ご使用されている端末</h2>
+<p id="d"></p> <script> d.textContent = navigator.userAgent; </script>
+<meta name="robots" content="noindex, nofollow">
+    
+  </body>
+  
+</html>
